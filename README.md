@@ -43,7 +43,26 @@ WorkFlow Pro is intended for people who want a more organized way to approach th
 WorkFlow Pro is about bringing practical workflow capabilities together in one dedicated desktop experience. It is not about adding complexity for its own sake; it is about making everyday work feel more organized, accessible, and manageable.
 
 **WorkFlow Pro — Your workspace. Your workflow. Your productivity.**
+
+
+Overview – Your home screen, featuring a welcome panel, date information, and global file search.
+<img width="1346" height="844" alt="Screenshot 2026-12-02 173246" src="https://github.com/user-attachments/assets/066a356b-9c2a-491a-bc72-ad0242380d84" />
+
+Documents – Organize and manage your files and folders. Move, rename, delete, and navigate your documents.
+<img width="1340" height="848" alt="Screenshot 2026-12-02 172942" src="https://github.com/user-attachments/assets/aace942e-744b-4315-84fb-2bf065cbddff" />
+
+Spreadsheets – Access and manage Excel and CSV files, search your spreadsheet library, preview files, and select worksheets.
+<img width="1344" height="845" alt="Screenshot 2026-12-02 173303" src="https://github.com/user-attachments/assets/ed984f1a-62af-4e1b-b562-8eec3ef00b12" />
+
+Workflows – View and manage workflows saved locally on your computer.
+Automations / Triggers – Set up customizable rules and automated actions to help reduce repetitive tasks.
+<img width="1348" height="844" alt="Screenshot 2026-12-02 173308" src="https://github.com/user-attachments/assets/e787a33e-ce6d-4c98-a37e-ed1df87386c5" />
+
+Reports – Generate useful reports from information stored in WorkFlow Pro, giving you a centralized way to review and organize important data from one workspace.
 <img width="1346" height="851" alt="Screenshot 2026-12-02 173312" src="https://github.com/user-attachments/assets/d408b4e0-44e1-41de-b394-61343658cad7" />
+
+Activity Calendar – View your file activity by date, including uploads, opens, renames, moves, and deletions.
+<img width="638" height="578" alt="Screenshot 2026-12-02 173651" src="https://github.com/user-attachments/assets/e858a60d-cad6-43f6-a3dc-e2dfa66c4052" />
 
 ---
 
