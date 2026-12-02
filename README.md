@@ -43,6 +43,7 @@ WorkFlow Pro is intended for people who want a more organized way to approach th
 WorkFlow Pro is about bringing practical workflow capabilities together in one dedicated desktop experience. It is not about adding complexity for its own sake; it is about making everyday work feel more organized, accessible, and manageable.
 
 **WorkFlow Pro — Your workspace. Your workflow. Your productivity.**
+<img width="1346" height="851" alt="Screenshot 2026-12-02 173312" src="https://github.com/user-attachments/assets/d408b4e0-44e1-41de-b394-61343658cad7" />
 
 ---
 
