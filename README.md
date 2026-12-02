@@ -1,3 +1,6 @@
+EARLY BUILD VERS 1.0.0 
+(Please give feedback and what I should add, I'm one person creating this in hopes of erasing the friction of my current job in medical records work)
+
 # WorkFlow Pro
 ## A Smarter, More Organized Way to Work
 
